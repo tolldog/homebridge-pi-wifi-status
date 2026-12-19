@@ -1,0 +1,27 @@
+{
+  "name": "homebridge-pi-wifi-status",
+  "displayName": "Pi Wi-Fi Status",
+  "version": "0.1.0",
+  "description": "Shows the Homebridge host's Wi-Fi signal strength and connection status as HomeKit sensors.",
+  "author": "Tim Toll <tolldog@tolldog.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tolldog/homebridge-pi-wifi-status.git"
+  },
+  "homepage": "https://github.com/tolldog/homebridge-pi-wifi-status#readme",
+  "bugs": {
+    "url": "https://github.com/tolldog/homebridge-pi-wifi-status/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "status.js", "config.schema.json", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "homebridge": "^1.8.0 || ^2.0.0",
+    "node": ">=20"
+  },
+  "keywords": ["homebridge-plugin", "wifi", "raspberry-pi"],
+  "license": "MIT"
+}

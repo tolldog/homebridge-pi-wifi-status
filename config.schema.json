@@ -1,0 +1,16 @@
+{
+  "pluginAlias": "PiWifiStatus",
+  "pluginType": "platform",
+  "singular": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": { "title": "Name", "type": "string", "default": "Pi Wi-Fi Status", "required": true },
+      "interface": { "title": "Wi-Fi interface", "type": "string", "default": "wlan0", "placeholder": "wlan0" },
+      "gateway": { "title": "Gateway to ping", "type": "string", "placeholder": "Default route", "description": "Leave empty to use the interface's default gateway." },
+      "intervalSec": { "title": "Update interval (seconds)", "type": "integer", "default": 30, "minimum": 10, "maximum": 3600 },
+      "signalName": { "title": "Signal sensor name", "type": "string", "default": "Wi-Fi Signal", "description": "Shown as a percentage: -50 dBm or better is 100 %, -100 dBm is 0 %." },
+      "connectedName": { "title": "Connection sensor name", "type": "string", "default": "Wi-Fi Connected", "description": "Contact sensor: closed when the link is up and the gateway answers a ping, open otherwise." }
+    }
+  }
+}
